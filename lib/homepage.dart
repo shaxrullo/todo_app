@@ -1,7 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:todolist/modul/data.dart';
-import 'package:todolist/modul/datePro.dart';
 import 'package:todolist/modul/newProvider.dart';
 
 class Homepage extends StatefulWidget {
